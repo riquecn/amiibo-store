@@ -1,0 +1,60 @@
+
+
+header{
+    background-color: white;
+    width: 100%;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 0.9rem;
+    padding: 0.3rem;
+    font-weight: 900;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0.7rem;
+    padding:0,5%;
+    padding-left: 25px;
+    border-radius: 25px;
+}
+
+.logo {
+    justify-self: start;
+    padding-right: 15px;
+}
+
+h1{
+    display: flex;
+    font-size: 1.1rem; 
+}
+
+p{
+    display: flex;
+    font-size: 0.8rem;
+    font-weight: 300;
+    flex-direction: row;
+    align-items: right;
+    padding-right: 80px;
+    
+}
+
+.menu {
+    display: flex;
+    align-items: right;
+    align-self: right;
+    padding-right: 15px;
+    gap: 10px;
+    color: black;
+}
+
+img{
+    max-width: 180px;
+    align-items: center;
+    justify-self: center;
+    justify-content: center;
+}
+
+button {
+    background-color: #fdf3e6 ;
+    color: black;
+    font-weight: 700;
+}

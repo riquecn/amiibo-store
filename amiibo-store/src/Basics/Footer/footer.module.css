@@ -1,0 +1,16 @@
+footer{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.footer{
+    font-size: 0.8rem;
+    font-weight: 300;
+}
+
+.copyright {
+    font-size: 0.2rem;
+}
